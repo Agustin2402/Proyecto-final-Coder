@@ -1,0 +1,31 @@
+/*fuente Coral Pixels
+Static*/
+
+@import url('https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Faster+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Faster+One&family=Rubik+Dirt&display=swap');
+
+h1{
+    color:rgb(13, 149, 13);
+    font-size: 48px;
+    font-family: "Faster One", system-ui;
+}
+
+
+p{
+    color: green;
+    font-size: 24px;
+    
+}
+.p-abajo{
+    color: orange;
+    font-size: 10px;
+     font-family: "Rubik Dirt", system-ui;
+}
+.li-nav{
+    list-style: none;
+}
+.nav-link{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+}
